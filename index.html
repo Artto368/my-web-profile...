@@ -3,48 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>โปรไฟล์ของฉัน</title>
-  <style>
-    body {
-      font-family: "Sarabun", Tahoma, sans-serif;
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      min-height: 100vh;
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-    .card {
-      background: white;
-      padding: 40px;
-      border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-      text-align: center;
-      max-width: 400px;
-    }
-    h1 { color: #333; }
-    p { color: #666; }
-    ul {
-      list-style: none;
-      padding: 0;
-      text-align: left;
-    }
-    li {
-      background: #f3f0ff;
-      margin: 10px 0;
-      padding: 12px 16px;
-      border-radius: 8px;
-    }
-  </style>
+  <title>โปรไฟล์ของอาร์ท</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="card">
-    <h1>สวัสดีครับ/ค่ะ</h1>
+    <button class="toggle" onclick="toggleTheme()" title="สลับโหมด">🌙</button>
+
+    <img class="avatar" src="me.jpg" alt="รูปโปรไฟล์"
+         onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><rect width=%22120%22 height=%22120%22 fill=%22%23764ba2%22/><text x=%2250%25%22 y=%2255%25%22 font-size=%2256%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-family=%22Arial%22>A</text></svg>'">
+
+    <h1>สวัสดีครับ</h1>
     <p>นี่คือเว็บโปรไฟล์ของฉันบน GitHub</p>
+
+    <h2>แนะนำตัว</h2>
+    <p class="about">
+      ผมกำลังเริ่มเรียนเขียนเว็บและใช้ GitHub
+      อยากทำเว็บของตัวเองให้ได้ในสักวัน
+    </p>
+
+    <h2>ข้อมูลทั่วไป</h2>
     <ul>
-      <li>ชื่อเล่น: (ใส่ชื่อเล่นของคุณ)</li>
+      <li>ชื่อเล่น: อาร์ทสุดหล่อ</li>
       <li>สิ่งที่กำลังเรียน: GitHub</li>
+      <li>งานอดิเรก: (ใส่งานอดิเรกของคุณ)</li>
     </ul>
-  </div>
+  </script>
 </body>
 </html>
